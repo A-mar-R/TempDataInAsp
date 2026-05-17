@@ -1,0 +1,17 @@
+﻿@ViewData["data"]
+<br />
+@ViewBag.data1
+<br />
+@TempData["data2"]
+
+@{
+    var data = TempData["data3"] as string[];
+
+    if (data != null)
+    {
+        foreach (var item in data)
+        {
+            <h1> @item</h1>
+        }
+    }
+}
